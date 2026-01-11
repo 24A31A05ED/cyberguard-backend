@@ -1,0 +1,16 @@
+# Ignore all environment files (API keys)
+.env
+.env.*
+
+# Ignore config files with keys
+config/apiKeys.js
+config/secrets.js
+# Ignore environment variables (API keys)
+.env
+
+# Ignore node modules
+node_modules/
+
+# Ignore uploads folder (optional if large)
+uploads/
+
